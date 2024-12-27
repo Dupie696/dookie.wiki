@@ -1,8 +1,12 @@
 install vscode from the windows store
+```bash
  <no instructions>
+```
 
 Set the shell to powershell (might be the default)
+```bash
  <no instructions>
+```
 
 install git
 ```bash

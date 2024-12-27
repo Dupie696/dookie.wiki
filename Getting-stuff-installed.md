@@ -5,12 +5,15 @@ Set the shell to powershell (might be the default)
  <no instructions>
 
 install git
- # winget install --id Git.Git -e --source winget
+```bash
+# winget install --id Git.Git -e --source winget
 
 make a private key
- # ssh-keygen -t ed25519 -C $(hostname) 
+```bash
+# ssh-keygen -t ed25519 -C $(hostname) 
 
 enable ssh-agent
+```Powershell
 # Start-Process powershell -ArgumentList "-NoProfile -ExecutionPolicy Bypass -Command `"Set-Service -Name ssh-agent -StartupType Manual; Start-Service ssh-agent`"" -Verb RunAs
 
 

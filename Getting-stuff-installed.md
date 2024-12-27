@@ -8,7 +8,7 @@ Set the shell to powershell (might be the default)
  <no instructions>
 ```
 
-install git
+install git with the Windows Package Manager
 ```bash
 # winget install --id Git.Git -e --source winget
 ```
@@ -26,4 +26,9 @@ enable ssh-agent
 set ssh-agent to autostart
 ```powershell
 # Start-Process powershell -ArgumentList "-NoProfile -ExecutionPolicy Bypass -Command `"Set-Service -Name ssh-agent -StartupType Automatic; Start-Service ssh-agent`"" -Verb RunAs
+```
+
+Add your ssh key to the ssh-agent
+```powershell
+ssh-add "$HOME\.ssh\id_ed25519"
 ```

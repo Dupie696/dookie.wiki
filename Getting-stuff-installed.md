@@ -1,20 +1,20 @@
 install vscode from the windows store
-```bash
+```powershell
  <no instructions>
 ```
 
 Set the shell to powershell (might be the default)
-```bash
+```powershell
  <no instructions>
 ```
 
 install git with the Windows Package Manager
-```bash
+```powershell
 # winget install --id Git.Git -e --source winget
 ```
 
 make a private key
-```bash
+```powershell
 # ssh-keygen -t ed25519 -C $(hostname) 
 ```
 
@@ -31,4 +31,11 @@ set ssh-agent to autostart
 Add your ssh key to the ssh-agent
 ```powershell
 ssh-add "$HOME\.ssh\id_ed25519"
+```
+
+# Troubleshooting
+
+If git is still prompting you for a password, set the ssh command to openssh
+```powershell
+git config --global core.sshCommand "C:/Windows/System32/OpenSSH/ssh.exe"
 ```
